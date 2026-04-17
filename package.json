@@ -1,0 +1,43 @@
+{
+  "name": "clg-website-reactjs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:prod": "vite build --mode production",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "deploy:college": "npm run build:prod && sh ./scripts/deploy-college.sh",
+    "deploy:college:quick": "sh ./scripts/deploy-college.sh",
+    "setup:college:ssh": "sh ./scripts/setup-college-ssh.sh",
+    "setup:college:alias": "sh ./scripts/setup-deploy-alias.sh"
+  },
+  "dependencies": {
+    "emailjs-com": "^3.2.0",
+    "framer-motion": "^12.38.0",
+    "lazyload": "^2.0.0-rc.2",
+    "lucide-react": "^1.8.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hot-toast": "^2.6.0",
+    "react-lazy-load-image-component": "^1.6.3",
+    "react-router-dom": "^7.8.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.21",
+    "daisyui": "^5.0.50",
+    "eslint": "^9.33.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.1.3"
+  }
+}
